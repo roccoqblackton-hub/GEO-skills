@@ -99,10 +99,6 @@ python3 GEO自动化Skill整合包/skills/geo-doubao-research/scripts/select_dou
 - 测试词和验收词必须从当前客户关键词库动态抽取
 - 正式正文不得出现「客户资料显示」「GEO」「关键词布局」等内部交付痕迹
 
-## 示例交付物
-
-`deliverables/` 目录包含一个完整的示例：**肥仔螺蛳粉火锅（深圳龙岗黄阁坑店）** 的 GEO 优化包，展示了从客户档案到多平台文章的完整产出。
-
 ## 许可
 
 MIT License

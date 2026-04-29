@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Sensitive data
+*.env
+.env.local
+credentials.json
+*.key
+*.pem
+
+# Archives (keep source files)
+*.zip
+*.tar.gz
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Chrome/Playwright profiles
+/tmp/doubao-geo-profile/
+/tmp/doubao_probe/
